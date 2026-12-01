@@ -14,15 +14,15 @@
     "version": "changeset version"
   },
   "dependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@godown/cli": "workspace:^",
     "@startracex/dev-config": "^0.7.0",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "rollup": "^4.68.2",
-    "turbo": "^2.11.10",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "rollup": "^4.68.9",
+    "turbo": "^2.11.13",
     "typescript": "^6.0.3",
     "typescript545": "npm:typescript@5.4.5"
   },
