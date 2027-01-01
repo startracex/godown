@@ -7,7 +7,7 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@rollup/pluginutils": "^5.5.1",
+    "@rollup/pluginutils": "^5.6.1",
     "minify-html-parts": "workspace:^"
   },
   "main": "index.js",
